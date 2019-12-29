@@ -31,3 +31,9 @@ The platformio.ini of a project should contain following:
 
 `; ; Custom Serial Monitor speed (baud rate)`
 `monitor_speed = 115200`
+
+Then run pio
+
+`$ cd project example folder`
+
+`$ pio run`
